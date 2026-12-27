@@ -2,7 +2,7 @@ import { Mail, MapPin, Phone, Zap } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 
 const CONTACT_CARDS: { label: string; value: string; href?: string; icon: LucideIcon }[] = [
-  { label: 'Correo', value: 'sincroenergiasas@gmail.com', href: 'mailto:sincroenergiasas@gmail.com', icon: Mail },
+  { label: 'Correo', value: 'carlos@sincro.energy', href: 'mailto:carlos@sincro.energy', icon: Mail },
   { label: 'Teléfono', value: '310 559 5811', href: 'tel:+573105595811', icon: Phone },
   { label: 'Dirección', value: 'Cr. 3 No. 22-01, Chía, Cundinamarca', icon: MapPin },
 ];
